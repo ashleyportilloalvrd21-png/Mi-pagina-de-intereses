@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi pagina de Interés</title>
+</head>
+<body>
+
+<h1>Mis Intereses</h1>
+
+<h2>Mis Actividades favoritas</h2>
+
+<ol>
+   <li>viajar mucho </li>
+   <li>ver partidos </li>
+   <li>salir a correr</li>
+   <li>ver series</li>
+
+</ol>
+
+<h2>Mis comidas favoritas</h2>
+
+<ul>
+   <li>sushi</li>
+   <li>carnes</li>
+   <li>pastas</li>
+   <li>ensaladas</li>
+</ul>
+
+<p>Estas son algunas de las cosas que mas me gustan.</p>
+
+</body>
+</html>
